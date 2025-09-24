@@ -1,0 +1,63 @@
+/* Reset */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  background: #111;
+  color: white;
+  font-family: Arial, sans-serif;
+  display: flex;
+  flex-direction: column;
+  gap: 30px; 
+  padding: 20px;
+}
+
+.grupo {
+  border: 1px solid rgb(216, 216, 216);
+  padding: 10px;
+  border-radius: 7px;
+}
+
+
+.linha {
+  display: flex;
+  gap: 20px;
+  justify-content: center;
+  margin-bottom: 20px;
+}
+
+.linha.primeira {
+  margin-bottom: 50px; 
+}
+
+
+.caixa {
+  height: 100px;
+  flex: 1;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-weight: bold;
+  font-size: 18px;
+  border: 2px solid;
+}
+
+
+.azul {
+  border-color: cyan;
+}
+
+.laranja {
+  border-color: orange;
+}
+
+.roxa {
+  border-color: violet;
+  flex: 1 1 100%;
+}
+
+
+
